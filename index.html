@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía Total Lisboa - Record Go</title>
+    <style>
+        :root { --primary: #ff6600; --blue: #0055aa; --green: #2e7d32; --dark: #333; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.4; padding: 10px; background: #f0f2f5; color: var(--dark); margin:0; }
+        .card { background: white; border-radius: 12px; padding: 15px; margin-bottom: 15px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); border-top: 4px solid var(--primary); }
+        .card-peajes { border-top-color: var(--blue); }
+        .card-gas { border-top-color: var(--green); }
+        h2 { font-size: 1.1rem; margin-top: 0; display: flex; align-items: center; gap: 8px; color: var(--dark); }
+        .step { display: flex; margin-bottom: 10px; font-size: 0.9rem; }
+        .num { background: var(--primary); color: white; border-radius: 50%; width: 20px; height: 20px; display: flex; align-items: center; justify-content: center; font-weight: bold; margin-right: 10px; flex-shrink: 0; font-size: 0.8rem; }
+        .btn { display: block; background: #4285F4; color: white; text-align: center; padding: 12px; border-radius: 8px; text-decoration: none; font-weight: bold; margin-top: 8px; font-size: 0.9rem; }
+        .btn-green { background: var(--green); }
+        .highlight { font-weight: bold; color: var(--primary); }
+        .badge { background: #e8f0fe; color: #1967d2; padding: 2px 6px; border-radius: 4px; font-size: 0.8rem; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h2>🚌 Llegada y Bus de Cortesía</h2>
+        <div class="step"><div class="num">1</div><div>Recoge maletas y sal a <b>Llegadas (Arrivals)</b>.</div></div>
+        <div class="step"><div class="num">2</div><div>Busca la tienda <span class="highlight">Vodafone</span>.</div></div>
+        <div class="step"><div class="num">3</div><div>Sal por la <span class="highlight">Puerta 4 (Exit 4)</span> a la derecha.</div></div>
+        <div class="step"><div class="num">4</div><div>Cruza el paso de peatones hacia la isleta central (Parada Hotel/Shuttles).</div></div>
+        <div class="step"><div class="num">5</div><div>Busca el bus blanco/naranja de <b>Record Go</b>.</div></div>
+        <a href="https://www.google.com/maps/search/?api=1&query=38.7686,-9.1295" class="btn">📍 GPS: Punto de Encuentro (Puerta 4)</a>
+    </div>
+
+    <div class="card card-peajes">
+        <h2>🛣️ Peajes: ¡Importante en Mostrador!</h2>
+        <p style="font-size: 0.9rem;">Pide activar el dispositivo <span class="badge">Via Verde</span>.</p>
+        <ul style="font-size: 0.85rem; padding-left: 20px;">
+            <li><b>Coste:</b> ~2€/día (máx. 20€/alquiler).</li>
+            <li><b>Uso:</b> Pasa por el carril con la <b>"V" verde</b> sin parar.</li>
+            <li><b>SCUT:</b> El dispositivo paga los arcos electrónicos automáticamente.</li>
+        </ul>
+        <p style="font-size: 0.8rem; color: #666;"><i>Evita pagar en Correos (CTT), es muy complejo para alquileres.</i></p>
+    </div>
+
+    <div class="card card-gas">
+        <h2>⛽ Gasolineras Baratas (Low Cost)</h2>
+        <p style="font-size: 0.85rem; margin-bottom: 5px;"><b>Para devolver el coche (junto a oficina):</b></p>
+        <a href="https://www.google.com/maps/search/?api=1&query=Prio+Prior+Velho" class="btn btn-green">⛽ PRIO Prior Velho (La más barata)</a>
+        
+        <p style="font-size: 0.85rem; margin-top: 15px; margin-bottom: 5px;"><b>En Lisboa Ciudad / Alrededores:</b></p>
+        <a href="https://www.google.com/maps/search/?api=1&query=Prio+Lisboa" class="btn btn-green">⛽ Buscar PRIO más cercana</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Auchan+Gasolina+Lisboa" class="btn btn-green">⛽ Gasolinera Auchan (Alfragide)</a>
+    </div>
+
+    <div class="card" style="border-top-color: #333;">
+        <h2>📞 Emergencias y Ayuda</h2>
+        <a href="tel:+351211357424" class="btn" style="background:#333;">📞 Llamar a Record Go Lisboa</a>
+        <a href="tel:112" class="btn" style="background:#d32f2f;">🆘 Emergencias Portugal (112)</a>
+    </div>
+
+    <p style="text-align:center; font-size: 0.7rem; color: #999;">Guía actualizada Domingo 17:30h Arrival</p>
+
+</body>
+</html>
